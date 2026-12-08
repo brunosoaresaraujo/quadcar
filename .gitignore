@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+node_modules/
+.env
+*.log
+.vscode/
+.idea/
+# vídeos originais (pesados), não vão para o git
+assets/video/_originais/
+# fotos originais dos carros (pesadas)
+assets/carros/_originais/

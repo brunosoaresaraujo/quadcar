@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuadCar | Seminovos selecionados</title>
+  <meta name="description" content="Seminovos selecionados, com laudo e procedência. Veja o estoque e fale com a gente.">
+  <meta name="theme-color" content="#0B0B0B">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,600;1,700;1,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/estoque.css">
+
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="site-header__logo" href="#topo" aria-label="QuadCar, ir para o início">
+      <img src="assets/img/logo-fundo-escuro.svg" alt="QuadCar" width="238" height="34">
+    </a>
+    <a class="btn btn--ghost btn--sm" href="#contato">
+      <span class="btn__label">Falar com a gente</span>
+    </a>
+  </header>
+
+  <main id="topo">
+    <section class="hero" aria-roledescription="carrossel" aria-label="Seminovos em destaque">
+
+      <!--
+        SLIDES DE VÍDEO
+        Cada slide tem duas versões do vídeo (sem áudio, comprimidas):
+          data-src    = 720p, para celular e conexão lenta
+          data-src-hd = 1080p, para telas grandes
+        Os originais ficam em assets/video/_originais (fora do git).
+      -->
+      <div class="hero__media" aria-hidden="true">
+        <div class="slide is-active">
+          <video muted loop playsinline preload="auto"
+                 poster="assets/img/poster-fusion2.jpg"
+                 data-src="assets/video/fusion2-sd.mp4"
+                 data-src-hd="assets/video/fusion2-hd.mp4"></video>
+        </div>
+        <div class="slide">
+          <video muted loop playsinline preload="none"
+                 poster="assets/img/poster-compas.jpg"
+                 data-src="assets/video/compas-sd.mp4"
+                 data-src-hd="assets/video/compas-hd.mp4"></video>
+        </div>
+        <div class="slide">
+          <video muted loop playsinline preload="none"
+                 poster="assets/img/poster-citroen.jpg"
+                 data-src="assets/video/citroen-sd.mp4"
+                 data-src-hd="assets/video/citroen-hd.mp4"></video>
+        </div>
+      </div>
+
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="hero__grain" aria-hidden="true"></div>
+      <div class="hero__sweep" aria-hidden="true"><i></i><i></i></div>
+
+      <div class="hero__content">
+        <h1 class="hero__title">
+          <span class="line">
+            <span class="w" style="--i:0"><span>Seu</span></span>
+            <span class="w" style="--i:1"><span>próximo</span></span>
+            <span class="w" style="--i:2"><span>carro</span></span>
+          </span>
+          <span class="line line--accent">
+            <span class="w" style="--i:3"><span>está</span></span>
+            <span class="w" style="--i:4"><span>aqui.</span></span>
+          </span>
+        </h1>
+
+        <p class="hero__lead">
+          Seminovos selecionados, com laudo e procedência. Veja o estoque e fale com a gente.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#estoque">
+            <span class="btn__label">
+              Ver estoque
+              <svg class="btn__icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+          <a class="btn btn--outline" href="#contato">
+            <span class="btn__label">Falar com a gente</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__bar">
+        <div class="hero__count" aria-live="off">
+          <span class="hero__num" data-current>01</span>
+          <span class="hero__of">/ 03</span>
+          <span class="hero__tag">Em destaque</span>
+        </div>
+
+        <ol class="hero__progress">
+          <li><button class="seg" type="button" aria-label="Ir para o destaque 1"><span class="seg__fill"></span></button></li>
+          <li><button class="seg" type="button" aria-label="Ir para o destaque 2"><span class="seg__fill"></span></button></li>
+          <li><button class="seg" type="button" aria-label="Ir para o destaque 3"><span class="seg__fill"></span></button></li>
+        </ol>
+
+        <div class="hero__ctrls">
+          <button class="ctrl" type="button" data-prev aria-label="Destaque anterior">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+          </button>
+          <button class="ctrl" type="button" data-toggle aria-label="Pausar vídeos">
+            <svg class="i-pause" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+            <svg class="i-play" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+          </button>
+          <button class="ctrl" type="button" data-next aria-label="Próximo destaque">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="stock" id="estoque" aria-labelledby="estoque-titulo">
+      <div class="stock__inner">
+        <header class="stock__head">
+          <p class="eyebrow">Nosso estoque</p>
+          <h2 class="stock__title" id="estoque-titulo">Escolha o seu. A gente cuida do resto.</h2>
+          <p class="stock__lead">Cada carro com fotos reais, laudo e procedência. Toque em um veículo para ver todos os detalhes.</p>
+        </header>
+
+        <div class="toolbar" id="toolbar" role="search">
+          <div class="toolbar__row">
+            <label class="field field--search">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <span class="sr-only">Buscar veículo</span>
+              <input id="f-busca" type="search" placeholder="Buscar por marca, modelo ou ano" autocomplete="off">
+            </label>
+            <label class="field field--select"><span class="field__label">Câmbio</span>
+              <select id="f-cambio"><option value="">Todos</option></select></label>
+            <label class="field field--select"><span class="field__label">Combustível</span>
+              <select id="f-comb"><option value="">Todos</option></select></label>
+            <label class="field field--select"><span class="field__label">Ordenar</span>
+              <select id="f-ordem">
+                <option value="padrao">Destaques</option>
+                <option value="menor-preco">Menor preço</option>
+                <option value="maior-preco">Maior preço</option>
+                <option value="menor-km">Menor km</option>
+                <option value="mais-novo">Mais novos</option>
+              </select></label>
+          </div>
+          <div class="chips" id="chips-marca" role="group" aria-label="Filtrar por marca"></div>
+        </div>
+
+        <div class="stock__bar">
+          <p class="stock__count" id="count" aria-live="polite"></p>
+          <button class="link-btn" id="clear" type="button" hidden>Limpar filtros</button>
+        </div>
+
+        <ul class="grid" id="grid"></ul>
+
+        <div class="empty" id="empty" hidden>
+          <h3>Nenhum carro com esses filtros</h3>
+          <p>Tente outra busca ou veja todo o estoque.</p>
+          <button class="btn btn--outline" id="empty-clear" type="button"><span class="btn__label">Ver todo o estoque</span></button>
+        </div>
+      </div>
+
+      <dialog class="vm" id="vm" aria-labelledby="vm-title">
+        <div class="vm__panel">
+          <button class="vm__close" type="button" data-close aria-label="Fechar">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+          <div class="vm__gallery">
+            <div class="vm__stagewrap">
+              <div class="vm__stage" id="vm-stage" tabindex="0" aria-label="Fotos do veículo"></div>
+              <button class="vm__nav vm__nav--prev" type="button" aria-label="Foto anterior"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+              <button class="vm__nav vm__nav--next" type="button" aria-label="Próxima foto"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+              <span class="vm__counter" id="vm-counter"></span>
+            </div>
+            <div class="vm__thumbs" id="vm-thumbs"></div>
+          </div>
+          <div class="vm__info">
+            <h3 class="vm__title" id="vm-title"></h3>
+            <p class="vm__version" id="vm-version"></p>
+            <p class="vm__price" id="vm-price"></p>
+            <dl class="vm__specs" id="vm-specs"></dl>
+            <p class="vm__desc" id="vm-desc"></p>
+            <div class="vm__actions">
+              <a class="btn btn--primary" id="vm-wa" href="#contato"><span class="btn__label">Tenho interesse</span></a>
+              <p class="vm__note">Laudo cautelar e procedência verificados.</p>
+            </div>
+          </div>
+        </div>
+      </dialog>
+    </section>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/estoque-data.js"></script>
+  <script src="assets/js/estoque.js"></script>
+</body>
+</html>
