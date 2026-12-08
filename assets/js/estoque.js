@@ -13,7 +13,47 @@
     const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 40);
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
+
+    /* menu móvel */
+    const toggle = header.querySelector('.nav-toggle');
+    const setMenu = (open) => {
+      header.classList.toggle('menu-open', open);
+      document.documentElement.classList.toggle('is-locked', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    };
+    toggle.addEventListener('click', () => setMenu(!header.classList.contains('menu-open')));
+    header.querySelectorAll('.nav a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+    window.matchMedia('(min-width: 861px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
+
+    /* link ativo conforme a seção na tela */
+    const links = [...header.querySelectorAll('.nav__list a')];
+    const targets = links.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    if ('IntersectionObserver' in window) {
+      const spy = new IntersectionObserver((es) => es.forEach((e) => {
+        if (!e.isIntersecting) return;
+        links.forEach((a) => a.classList.toggle('is-active', a.getAttribute('href') === '#' + e.target.id));
+      }), { rootMargin: '-45% 0px -50% 0px' });
+      targets.forEach((t) => spy.observe(t));
+    }
   }
+
+  /* botões de WhatsApp e blocos que aparecem ao rolar (qualquer seção) */
+  const _num = String((window.QUADCAR_CONTATO || {}).whatsapp || '').replace(/\D/g, '');
+  document.querySelectorAll('[data-wa]').forEach((a) => {
+    if (!_num) return;                       // sem número: o botão rola até #contato
+    a.href = `https://wa.me/${_num}?text=${encodeURIComponent(a.dataset.msg || '')}`;
+    a.target = '_blank';
+    a.rel = 'noopener';
+  });
+  const _rv = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window) {
+    const o = new IntersectionObserver((es) => es.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add('is-in'); o.unobserve(e.target); }
+    }), { rootMargin: '0px 0px -10% 0px', threshold: 0.08 });
+    _rv.forEach((el) => o.observe(el));
+  } else { _rv.forEach((el) => el.classList.add('is-in')); }
 
   const section = document.getElementById('estoque');
   if (!section) return;

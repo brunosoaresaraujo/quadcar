@@ -16,6 +16,8 @@
     rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/estoque.css">
+  <link rel="stylesheet" href="assets/css/consultoria.css">
+  <link rel="stylesheet" href="assets/css/rodape.css">
 
   <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -26,9 +28,21 @@
     <a class="site-header__logo" href="#topo" aria-label="QuadCar, ir para o início">
       <img src="assets/img/logo-fundo-escuro.svg" alt="QuadCar" width="238" height="34">
     </a>
-    <a class="btn btn--ghost btn--sm" href="#contato">
-      <span class="btn__label">Falar com a gente</span>
-    </a>
+
+    <nav class="nav" id="menu" aria-label="Principal">
+      <ul class="nav__list">
+        <li><a href="#estoque">Estoque</a></li>
+        <li><a href="#consultoria">Consultoria</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <a class="btn btn--primary btn--sm nav__cta" href="#contato" data-wa data-msg="Olá! Vim pelo site da QuadCar e gostaria de falar com vocês.">
+        <span class="btn__label">Falar com a gente</span>
+      </a>
+    </nav>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
   </header>
 
   <main id="topo">
@@ -229,7 +243,91 @@
         </div>
       </dialog>
     </section>
+    <section class="consult" id="consultoria" aria-labelledby="consult-titulo">
+      <div class="consult__inner">
+
+        <div class="consult__copy" data-reveal>
+          <p class="eyebrow">Consultoria na compra</p>
+          <h2 class="consult__title" id="consult-titulo">Não entende de carro? A gente entende por você.</h2>
+          <p class="consult__lead">Comprar um carro é uma das decisões mais caras que você vai tomar. Não precisa fazer isso no escuro: a gente analisa junto com você e te ajuda a escolher o carro certo, pelo preço certo.</p>
+
+          <ul class="fears" aria-label="Dúvidas comuns na hora de comprar">
+            <li>O preço está justo ou estou pagando a mais?</li>
+            <li>Será que esse carro tem algum problema escondido?</li>
+            <li>Qual modelo realmente cabe no meu bolso e na minha rotina?</li>
+          </ul>
+
+          <p class="consult__answer">Se alguma dessas perguntas já passou pela sua cabeça, é exatamente aqui que a gente entra.</p>
+
+          <div class="consult__actions">
+            <a class="btn btn--primary" href="#contato" data-wa data-msg="Olá! Vi o site da QuadCar e quero ajuda para escolher o meu próximo carro.">
+              <span class="btn__label">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.1.9.92-3.03-.2-.31a8.2 8.2 0 1 1 6.88 3.77Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.13-.56.12-.17.25-.64.8-.78.96-.14.17-.29.19-.54.06a6.7 6.7 0 0 1-3.3-2.88c-.25-.43.25-.4.72-1.33.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.48a.93.93 0 0 0-.67.31c-.23.25-.88.86-.88 2.1s.9 2.43 1.03 2.6c.12.17 1.78 2.72 4.3 3.82 1.6.69 2.23.75 3.03.63.49-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.1-.23-.17-.48-.29Z"/></svg>
+                Quero ajuda para escolher
+              </span>
+            </a>
+            <a class="consult__ghost" href="#estoque">Voltar ao estoque</a>
+          </div>
+        </div>
+
+        <ol class="steps" aria-label="Como funciona a consultoria">
+          <li class="step" data-reveal style="--d:1">
+            <span class="step__n" aria-hidden="true">01</span>
+            <div>
+              <h3>Você conta o que precisa</h3>
+              <p>Para que você vai usar o carro, quanto pode investir e o que não abre mão. Sem pressão e sem termos técnicos.</p>
+            </div>
+          </li>
+          <li class="step" data-reveal style="--d:2">
+            <span class="step__n" aria-hidden="true">02</span>
+            <div>
+              <h3>A gente analisa os carros</h3>
+              <p>Olhamos histórico, laudo, procedência e preço de cada opção, para mostrar o que realmente vale a pena e o que não vale.</p>
+            </div>
+          </li>
+          <li class="step" data-reveal style="--d:3">
+            <span class="step__n" aria-hidden="true">03</span>
+            <div>
+              <h3>Você decide com segurança</h3>
+              <p>Recebe uma recomendação clara e honesta. Fecha negócio com quem entende, e sem sustos depois da compra.</p>
+            </div>
+          </li>
+        </ol>
+
+      </div>
+    </section>
   </main>
+
+  <footer class="footer" id="contato">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <a href="#topo" aria-label="QuadCar, voltar ao topo"><img src="assets/img/logo-fundo-escuro.svg" alt="QuadCar" width="238" height="34" loading="lazy"></a>
+        <p>Seminovos selecionados, com laudo e procedência.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Rodapé">
+        <h2>Navegue</h2>
+        <ul>
+          <li><a href="#topo">Início</a></li>
+          <li><a href="#estoque">Estoque</a></li>
+          <li><a href="#consultoria">Consultoria na compra</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h2>Fale com a gente</h2>
+        <p>Tire dúvidas, combine uma visita ou peça ajuda para escolher o seu carro.</p>
+        <a class="btn btn--primary btn--sm" href="#contato" data-wa data-msg="Olá! Vim pelo site da QuadCar e gostaria de falar com vocês.">
+          <span class="btn__label">Chamar no WhatsApp</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__bar">
+      <p>© <span id="ano">2026</span> QuadCar. Todos os direitos reservados.</p>
+      <a href="#topo" class="footer__top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
 
   <script src="assets/js/main.js"></script>
   <script src="assets/js/estoque-data.js"></script>

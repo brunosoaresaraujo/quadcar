@@ -18,7 +18,7 @@
 window.QUADCAR_CONTATO = {
   // WhatsApp com DDI + DDD + número, só dígitos. Ex.: '5561999999999'
   // Enquanto estiver vazio, os botões de contato levam para #contato.
-  whatsapp: ''
+  whatsapp: '556199145373'
 };
 
 window.QUADCAR_ESTOQUE = [
@@ -47,15 +47,15 @@ window.QUADCAR_ESTOQUE = [
     id: 'ford-focus',
     marca: 'Ford',
     modelo: 'Focus',
-    versao: '',
-    ano: null,
-    km: null,
-    cambio: '',
+    versao: 'SE AT 2.0 S',
+    ano: 2015,
+    km: 175900,
+    cambio: 'Automático',
     combustivel: '',
     cor: 'Branco',
-    preco: null,
+    preco: 50900,
     destaque: false,
-    descricao: '',
+    descricao: 'Revisão feita recentemente\nChave reserva e manual\nCarro íntegro e confiável\nInterior impecável, sem detalhes\nLaudo cautelar',
     fotos: [
       'assets/carros/car-focus-3',
       'assets/carros/car-focus-2',
@@ -80,6 +80,27 @@ window.QUADCAR_ESTOQUE = [
     fotos: [
       'assets/carros/car-sw4-2',
       'assets/carros/car-sw4-1'
+    ]
+  },
+  {
+    id: 'jeep-renegade',
+    marca: 'Jeep',
+    modelo: 'Renegade',
+    versao: '1.8 Sport',
+    ano: 2016,
+    km: 96000,
+    cambio: '',
+    combustivel: '',
+    cor: 'Vermelho',
+    preco: 65800,
+    destaque: false,
+    descricao: 'Revisões na concessionária até 90 mil km\nChave reserva e manual\nTeto solar panorâmico\nCarro totalmente íntegro, mecânica e lataria\nLaudo cautelar',
+    fotos: [
+      'assets/carros/car-renegade-2',
+      'assets/carros/car-renegade-1',
+      'assets/carros/car-renegade-4',
+      'assets/carros/car-renegade-3',
+      'assets/carros/car-renegade-5'
     ]
   }
 ];

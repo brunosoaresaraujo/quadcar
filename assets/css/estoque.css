@@ -792,15 +792,6 @@ html.is-locked { overflow: hidden; scrollbar-gutter: stable; }
   .vm[open], .vm[open]::backdrop { animation: none; }
 }
 
-/* cabeçalho com fundo depois de rolar */
-.site-header { transition: background-color .35s, backdrop-filter .35s, box-shadow .35s; }
-.site-header.is-scrolled {
-  background: rgba(11, 11, 11, .82);
-  -webkit-backdrop-filter: blur(14px);
-  backdrop-filter: blur(14px);
-  box-shadow: 0 1px 0 rgba(255, 255, 255, .06);
-}
-
 @media (max-width: 899px) {
   .toolbar__row > .field--select:last-child { grid-column: 1 / -1; }
 }
