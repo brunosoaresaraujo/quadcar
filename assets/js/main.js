@@ -66,8 +66,9 @@
 
   const setProgress = () => {
     fills.forEach((f, i) => {
-      const p = i < current ? 1 : i === current ? Math.min(elapsed / duration, 1) : 0;
+      const p = i === current ? Math.min(elapsed / duration, 1) : 0;
       f.style.setProperty('--p', p.toFixed(4));
+      segs[i].classList.toggle('is-active', i === current);
     });
   };
 
